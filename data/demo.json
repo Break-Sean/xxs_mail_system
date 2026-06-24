@@ -1,0 +1,14 @@
+{
+    "project": "AI-Mail-System",
+    "version": "1.0.0",
+    "status": "ready",
+    "todo_list": [
+        "每日数据监控",
+        "重要消息邮件推送",
+        "AI 智能摘要分析"
+    ],
+    "metrics": {
+        "uptime": "99.9%",
+        "last_update": "2026-06-23"
+    }
+}

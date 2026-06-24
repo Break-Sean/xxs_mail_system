@@ -1,0 +1,8 @@
+{
+    "sources": [
+        {
+            "type": "file",
+            "file_path": "data/demo.json"
+        }
+    ]
+}
